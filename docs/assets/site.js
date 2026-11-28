@@ -1,8 +1,8 @@
 // Shared page furniture for the numtheory docs: the contents column, the theme
 // switch and the code boxes. Add each topic page to PAGES as it is written.
 
-import * as A from "./numtheory.js?v=898ebbb849";
-import { mountRunboxes } from "./runbox.js?v=898ebbb849";
+import * as A from "./numtheory.js?v=7da9391340";
+import { mountRunboxes } from "./runbox.js?v=7da9391340";
 
 export { A };
 
