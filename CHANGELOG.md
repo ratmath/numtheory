@@ -1,5 +1,9 @@
 # Changelog
 
+## Unreleased
+
+- Requires Core 0.12: the `@ratmath/core` peer range is now `>=0.12.0` (Core 0.12 returns Integers from `floor`/`ceil`/`trunc`/`round` and rounds half up by default).
+
 ## 0.3.0 (unreleased)
 
 - `factorialValuation(n, b)`: Legendre's formula for the exponent of a prime
