@@ -1,6 +1,6 @@
 # @ratmath/numtheory 0.3.0: full documentation
 
-> Number theory for RatMath: primes with certificates, congruences, Diophantine equations, p-adic numbers, elliptic curves, number fields with proven class groups and units, and zeta and L values. From https://ratmath.com/numtheory/, commit e340cee. Each page ends with a runnable example; in it, PRINT(...) prints.
+> Number theory for RatMath: primes with certificates, congruences, Diophantine equations, p-adic numbers, elliptic curves, number fields with proven class groups and units, and zeta and L values. From https://ratmath.com/numtheory/, commit 3399dbd. Each page ends with a runnable example; in it, PRINT(...) prints.
 
 
 ---
